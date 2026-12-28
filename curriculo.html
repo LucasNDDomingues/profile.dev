@@ -1,126 +1,212 @@
-<!DOCTYPE html>
-<html lang="pt-br" class="light">
+<!doctype html>
+<html lang="pt-BR" class="light">
 
 <head>
-  <link rel="preconnect" href="https://fonts.googleapis.com" />
-
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-
-  <link href="https://fonts.googleapis.com/css2?family=Rubik:ital,wght@0,300..900;1,300..900&display=swap"
-    rel="stylesheet" />
-
-  <link rel="preconnect" href="https://fonts.googleapis.com" />
-
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-
-  <link href="https://fonts.googleapis.com/css2?family=Oxanium:wght@200..800&display=swap" rel="stylesheet" />
-
   <meta charset="UTF-8" />
-
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-
-  <title>CURRICULO</title>
-
-  <link rel="stylesheet" href="./style.css" />
-
+  <meta name="theme-color" content="#f4f4f4" />
+  <meta name="description" content="Currículo demonstrativo de Lucas Domingues, desenvolvedor front-end." />
+  <title>Currículo — Lucas Domingues</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="./home.css" />
+  <link rel="stylesheet" href="./resume.css" />
+  <script src="./home.js" defer></script>
 </head>
 
-<body>
-
-  <div id="container2">
-    <div id="sidebar">
-      <div class="picture"><img src="./assents/perfil.png" alt=""></div>
-      <div id="information">
-        <h3>teste</h3>
-        <h3>testes</h3>
-        <h3>teste</h3>
-        <h3>testes</h3>
-        <h3>teste</h3>
-        <h3>testes</h3>
-        <h3>teste</h3>
-        <h3>testes</h3>
-
-
-      </div>
-
-
-    </div>
-
-    <div>
-      <div>
-        <h1>NOME COMPLETO DA PESSOA</h1>
-      </div>
-      <div id="title">
-        <h2>SOBRE MIM</h2>
-      </div>
-      <div id="page">
-        <ul>
-          <li class="text-align">
-            Lorem ipsum dolor sit amet. Et itaque totam At dicta rerum a voluptatibus modi sit praesentium nemo aut quae
-            sapiente!
-            Rem temporibus sunt ad consequatur voluptatem ex totam rerum quo eaque quisquam. Aut voluptate iure ut
-            tenetur
-            unde sit
-            galisum eveniet et adipisci maiores aut omnis vero. Eum quia voluptatem et temporibus aliquam est
-            praesentium
-            dolorum et
-            voluptas veritatis est similique rerum ut facilis molestiae.
-
-            Non voluptas libero ea dignissimos consectetur qui minima praesentium cum harum quae. Sit quaerat Quis sit
-            veniam
-            galisum quo maxime error ea aperiam sunt. Gerador de texto
-
-            Et eligendi facere et placeat distinctio et deleniti inventore eos sint magnam. Et libero reprehenderit qui
-            voluptate
-            dolorem est quisquam sint et molestiae sunt. Est perspiciatis voluptatum aut tenetur magni id soluta soluta
-            et
-            impedit
-            nihil. Ad velit sapiente et voluptatem molestias nam veniam eveniet.
-
-          </li>
-        </ul>
-      </div>
-      <div id="title">
-        <h2>FORMAÇÃO ACADEMICA</h2>
-      </div>
-      <div id="page">
-        <ul>
-          <li class="text-align">
-            Lorem ipsum dolor sit amet. Et itaque totam At dicta rerum a voluptatibus modi sit praesentium nemo aut quae
-            sapiente!
-            Rem temporibus sunt ad consequatur voluptatem ex totam rerum quo eaque quisquam. Aut voluptate iure ut
-            tenetur
-            unde sit
-            galisum eveniet et adipisci maiores aut omnis vero. Eum quia voluptatem et temporibus aliquam est
-            praesentium
-            dolorum et
-            voluptas veritatis est similique rerum ut facilis molestiae.
-
-            Non voluptas libero ea dignissimos consectetur qui minima praesentium cum harum quae. Sit quaerat Quis sit
-            veniam
-            galisum quo maxime error ea aperiam sunt. Gerador de texto
-
-            Et eligendi facere et placeat distinctio et deleniti inventore eos sint magnam. Et libero reprehenderit qui
-            voluptate
-            dolorem est quisquam sint et molestiae sunt. Est perspiciatis voluptatum aut tenetur magni id soluta soluta
-            et
-            impedit
-            nihil. Ad velit sapiente et voluptatem molestias nam veniam eveniet.
-
-          </li>
-        </ul>
-      </div>
-
-    </div>
+<body class="resume-page">
+  <canvas class="interactive-background" aria-hidden="true"></canvas>
+  <a class="skip-link" href="#main">Pular para o conteúdo</a>
+  <div class="scroll-progress" aria-hidden="true">
+    <span class="scroll-progress__bar"></span>
   </div>
 
+  <header class="site-header">
+    <a class="brand" href="./index.html" aria-label="Lucas Domingues — página inicial">
+      <span class="brand__mark">LD</span>
+      <span class="brand__copy">
+        <span class="brand__name">Lucas Domingues</span>
+        <span class="brand__label">Currículo profissional</span>
+      </span>
+    </a>
 
+    <nav class="site-nav" aria-label="Navegação do currículo">
+      <a href="#perfil">Perfil</a>
+      <a href="#experiencia">Experiência</a>
+      <a href="#formacao">Formação</a>
+      <a href="#competencias">Competências</a>
+    </nav>
 
+    <button class="theme-toggle" type="button" aria-label="Ativar tema escuro" aria-pressed="false">
+      <span class="theme-toggle__track" aria-hidden="true">
+        <span class="theme-toggle__thumb"></span>
+      </span>
+    </button>
+  </header>
 
+  <main id="main">
+    <section class="resume-intro page-shell" aria-labelledby="resume-name">
+      <div class="resume-intro__copy">
+        <p class="eyebrow intro-reveal" style="--delay: 80ms">
+          <span class="eyebrow__dot" aria-hidden="true"></span>
+          Modelo <span aria-hidden="true">/</span> Dados demonstrativos
+        </p>
+        <h1 class="resume-intro__name intro-reveal" id="resume-name" style="--delay: 180ms">
+          Lucas<br />Domingues<span>.</span>
+        </h1>
+        <p class="resume-intro__role intro-reveal" style="--delay: 280ms">Desenvolvedor web <span>·</span> Front-end</p>
+        <p class="resume-intro__summary intro-reveal" style="--delay: 360ms">
+          Construo interfaces acessíveis e responsivas, conectando design e tecnologia.
+          Gosto de transformar problemas complexos em experiências digitais claras,
+          rápidas e fáceis de usar.
+        </p>
+        <div class="resume-print-reveal intro-reveal" style="--delay: 460ms">
+          <button class="pill-button pill-button--primary resume-print-button magnetic" type="button" data-print-resume>
+            Imprimir / salvar PDF <span aria-hidden="true">↗</span>
+          </button>
+        </div>
+      </div>
 
-  <script type="module" src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.esm.js"></script>
-  <script nomodule src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.js"></script>
-  <script src="./script.js"></script>
+      <div class="resume-contact-reveal intro-reveal" style="--delay: 260ms">
+        <aside class="resume-contact-card" data-tilt aria-labelledby="contact-title">
+          <div class="resume-contact-card__top">
+            <p>Contato direto</p>
+            <span class="resume-contact-card__signal" aria-hidden="true"></span>
+          </div>
+          <h2 id="contact-title">Vamos conversar.</h2>
+          <p class="resume-contact-card__note">Disponível para projetos e oportunidades.</p>
+          <div class="resume-contact-card__links">
+            <a href="https://www.linkedin.com/in/lucasnddomingues/" target="_blank" rel="noopener noreferrer">
+              <span>LinkedIn</span><span aria-hidden="true">↗</span>
+            </a>
+            <a href="https://github.com/LucasNDDomingues" target="_blank" rel="noopener noreferrer">
+              <span>GitHub</span><span aria-hidden="true">↗</span>
+            </a>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <div class="resume-layout page-shell">
+      <aside class="resume-sidebar">
+        <section class="resume-block reveal-on-scroll" id="competencias" aria-labelledby="skills-title">
+          <h2 class="resume-section-label" id="skills-title">Competências</h2>
+          <div class="resume-skill-group">
+            <h3>Front-end</h3>
+            <ul class="skill-tags">
+              <li>HTML</li><li>CSS</li><li>JavaScript</li><li>React</li><li>TypeScript</li><li>Git</li>
+            </ul>
+          </div>
+          <div class="resume-skill-group">
+            <h3>Interface</h3>
+            <ul class="skill-tags">
+              <li>Design responsivo</li><li>Acessibilidade</li><li>Figma</li>
+            </ul>
+          </div>
+        </section>
+
+        <section class="resume-block reveal-on-scroll" aria-labelledby="languages-title">
+          <h2 class="resume-section-label" id="languages-title">Idiomas</h2>
+          <div class="resume-language">
+            <span>Português</span><span>Nativo</span>
+          </div>
+          <div class="resume-language">
+            <span>Inglês</span><span>Intermediário</span>
+          </div>
+        </section>
+
+        <section class="resume-block reveal-on-scroll" aria-labelledby="focus-title">
+          <h2 class="resume-section-label" id="focus-title">Foco de trabalho</h2>
+          <ul class="resume-focus-list">
+            <li>Componentes reutilizáveis</li>
+            <li>Performance web</li>
+            <li>Colaboração com design</li>
+          </ul>
+        </section>
+      </aside>
+
+      <div class="resume-content">
+        <section class="resume-block reveal-on-scroll" id="perfil" aria-labelledby="profile-title">
+          <h2 class="resume-section-label" id="profile-title"><span>01</span> Perfil</h2>
+          <p class="resume-profile-copy">
+            Desenvolvedor front-end com foco em produtos digitais, sistemas de interface
+            e experiências inclusivas. Trabalho de ponta a ponta: da leitura do problema
+            à entrega, validação e evolução da solução.
+          </p>
+        </section>
+
+        <section class="resume-block reveal-on-scroll" id="experiencia" aria-labelledby="experience-title">
+          <h2 class="resume-section-label" id="experience-title"><span>02</span> Experiência</h2>
+          <div class="resume-timeline">
+            <article class="resume-entry">
+              <p class="resume-entry__date">2023 — Atual</p>
+              <h3>Desenvolvedor Front-end</h3>
+              <p class="resume-entry__company">Studio Norte <span>/</span> Produto digital</p>
+              <p class="resume-entry__description">
+                Criação de interfaces responsivas, componentes reutilizáveis e fluxos acessíveis
+                em colaboração com design e produto.
+              </p>
+            </article>
+            <article class="resume-entry">
+              <p class="resume-entry__date">2021 — 2023</p>
+              <h3>Desenvolvedor Web</h3>
+              <p class="resume-entry__company">Ateliê Digital <span>/</span> Estúdio criativo</p>
+              <p class="resume-entry__description">
+                Implementação de páginas e experiências de campanha, com atenção a desempenho,
+                consistência visual e manutenção.
+              </p>
+            </article>
+            <article class="resume-entry">
+              <p class="resume-entry__date">2020 — 2021</p>
+              <h3>Projetos independentes</h3>
+              <p class="resume-entry__company">Autônomo <span>/</span> Desenvolvimento web</p>
+              <p class="resume-entry__description">
+                Protótipos e sites para pequenos negócios, do briefing à publicação e aos
+                ajustes pós-lançamento.
+              </p>
+            </article>
+          </div>
+        </section>
+
+        <section class="resume-block reveal-on-scroll" id="formacao" aria-labelledby="education-title">
+          <h2 class="resume-section-label" id="education-title"><span>03</span> Formação</h2>
+          <article class="resume-entry resume-entry--education">
+            <p class="resume-entry__date">2020 — 2022</p>
+            <h3>Análise e Desenvolvimento de Sistemas</h3>
+            <p class="resume-entry__company">Tecnólogo <span>/</span> Formação demonstrativa</p>
+            <p class="resume-entry__description">
+              Fundamentos de programação, engenharia de software e desenvolvimento de aplicações.
+            </p>
+          </article>
+        </section>
+
+        <section class="resume-block reveal-on-scroll" aria-labelledby="projects-title">
+          <h2 class="resume-section-label" id="projects-title"><span>04</span> Projetos selecionados</h2>
+          <div class="resume-project-grid">
+            <a class="resume-project magnetic" data-tilt href="https://github.com/LucasNDDomingues?tab=repositories" target="_blank" rel="noopener noreferrer">
+              <span class="resume-project__index">01 / INTERFACE</span>
+              <span class="resume-project__title">Portfólio responsivo</span>
+              <span class="resume-project__stack">HTML · CSS · JavaScript</span>
+              <span class="resume-project__arrow" aria-hidden="true">↗</span>
+            </a>
+            <a class="resume-project magnetic" data-tilt href="https://github.com/LucasNDDomingues?tab=repositories" target="_blank" rel="noopener noreferrer">
+              <span class="resume-project__index">02 / COMPONENTES</span>
+              <span class="resume-project__title">Sistema de interface</span>
+              <span class="resume-project__stack">React · TypeScript · Figma</span>
+              <span class="resume-project__arrow" aria-hidden="true">↗</span>
+            </a>
+          </div>
+        </section>
+      </div>
+    </div>
+  </main>
+
+  <footer class="resume-footer page-shell">
+    <p>Currículo <span>/</span> Lucas Domingues</p>
+    <p class="resume-footer__note">Experiências, empresas e formação deste modelo são demonstrativas.</p>
+    <a href="./index.html">Voltar ao portfólio <span aria-hidden="true">↗</span></a>
+  </footer>
 </body>
 
 </html>

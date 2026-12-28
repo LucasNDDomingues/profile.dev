@@ -1,83 +1,134 @@
-<!DOCTYPE html>
-<html lang="pt-br" class="light">
+<!doctype html>
+<html lang="pt-BR" class="light">
 
 <head>
-  <link rel="preconnect" href="https://fonts.googleapis.com" />
-
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-
-  <link href="https://fonts.googleapis.com/css2?family=Rubik:ital,wght@0,300..900;1,300..900&display=swap"
-    rel="stylesheet" />
-
-  <link rel="preconnect" href="https://fonts.googleapis.com" />
-
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-
-  <link href="https://fonts.googleapis.com/css2?family=Oxanium:wght@200..800&display=swap" rel="stylesheet" />
-
   <meta charset="UTF-8" />
-
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-
-  <title>HOME</title>
-
-  <link rel="stylesheet" href="./style.css" />
-
+  <meta name="theme-color" content="#f4f4f4" />
+  <meta name="description" content="Portfólio pessoal de Lucas Domingues: projetos, trajetória e contatos." />
+  <title>Lucas Domingues — Portfólio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="./home.css" />
+  <script src="./home.js" defer></script>
 </head>
 
 <body>
-  <div id="container1">
-    <div id="profile">
-      <img src="./assents/perfil-borda-preta.png" alt="" />
-      <p>@lucas.domingues___
-      </p>
-    </div>
-    <div id="switch" onclick="toggleMode()">
-      <button></button>
-      <span></span>
-    </div>
-    <ul>
-      <li>
-        <a href="https://github.com/LucasNDDomingues" target="_blank">SOBRE MIM
-        </a>
-
-      </li>
-      <li>
-        <a href="https://github.com/LucasNDDomingues?tab=repositories" target="_blank">REPOSITÓRIOS
-        </a>
-      </li>
-      <li>
-        <a href="./curriculo.html" target="_blank">CURRICULO
-        </a>
-      </li>
-
-    </ul>
-    <div id="social-links">
-      <a href="https://www.linkedin.com/in/lucasnddomingues/" target="_blank">
-        <ion-icon name="logo-linkedin"></ion-icon>
-      </a>
-
-      <a href="https://github.com/LucasNDDomingues" target="_blank">
-        <ion-icon name="logo-github"></ion-icon>
-      </a>
-
-      <a href="https://www.instagram.com/lucas.domingues___/" target="_blank">
-        <ion-icon name="logo-instagram"></ion-icon>
-      </a>
-
-    </div>
-
-    <footer>
-      ♥ Feito com carinho por <a target="_blank"
-        href="https://github.com/LucasNDDomingues?tab=repositories">LucasNDDomingues</a> ♥
-    </footer>
-
+  <canvas class="interactive-background" aria-hidden="true"></canvas>
+  <a class="skip-link" href="#main">Pular para o conteúdo</a>
+  <div class="scroll-progress" aria-hidden="true">
+    <span class="scroll-progress__bar"></span>
   </div>
 
+  <header class="site-header" id="top">
+    <a class="brand" href="#top" aria-label="Lucas Domingues — início">
+      <span class="brand__mark">LD</span>
+      <span class="brand__copy">
+        <span class="brand__name">Lucas Domingues</span>
+        <span class="brand__label">Portfólio pessoal</span>
+      </span>
+    </a>
 
-  <script type="module" src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.esm.js"></script>
-  <script nomodule src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.js"></script>
-  <script src="./script.js"></script>
+    <nav class="site-nav" aria-label="Navegação principal">
+      <a href="#links">Sobre mim</a>
+      <a href="https://github.com/LucasNDDomingues?tab=repositories" target="_blank" rel="noopener noreferrer">Repositórios</a>
+      <a href="./curriculo.html">Currículo</a>
+    </nav>
+
+    <button class="theme-toggle" type="button" aria-label="Ativar tema escuro" aria-pressed="false">
+      <span class="theme-toggle__track" aria-hidden="true">
+        <span class="theme-toggle__thumb"></span>
+      </span>
+    </button>
+  </header>
+
+  <main id="main">
+    <section class="hero page-shell" aria-labelledby="hero-title">
+      <div class="hero__copy">
+        <p class="eyebrow intro-reveal" style="--delay: 80ms">
+          <span class="eyebrow__dot" aria-hidden="true"></span>
+          Portfólio
+        </p>
+
+        <h1 class="hero__title intro-reveal" id="hero-title" style="--delay: 180ms">
+          <span class="hero__title-mask" style="--line-delay: 0ms"><span>Lucas</span></span>
+          <span class="hero__title-mask" style="--line-delay: 110ms"><span>Domingues<span class="hero__period">.</span></span></span>
+        </h1>
+
+        <p class="hero__mantra intro-reveal" style="--delay: 300ms">Criar. Aprender. Evoluir.</p>
+        <p class="hero__description intro-reveal" style="--delay: 380ms">
+          Desenvolvimento, curiosidade e ideias em movimento. Um espaço para conhecer meus projetos,
+          minha trajetória e os próximos passos.
+        </p>
+
+        <div class="hero__actions intro-reveal" style="--delay: 480ms">
+          <a class="pill-button pill-button--primary magnetic" href="https://github.com/LucasNDDomingues?tab=repositories" target="_blank" rel="noopener noreferrer">
+            Explorar repositórios <span aria-hidden="true">↗</span>
+          </a>
+          <a class="pill-button pill-button--outline magnetic" href="./curriculo.html">
+            Ver currículo <span aria-hidden="true">↗</span>
+          </a>
+        </div>
+      </div>
+
+      <div class="portrait-reveal intro-reveal" style="--delay: 260ms">
+        <figure class="portrait-stage" data-tilt>
+          <span class="portrait-stage__orbit portrait-stage__orbit--outer" aria-hidden="true"></span>
+          <span class="portrait-stage__orbit portrait-stage__orbit--inner" aria-hidden="true"></span>
+          <span class="portrait-stage__satellite" aria-hidden="true"></span>
+          <div class="portrait-stage__photo">
+            <img src="./assents/perfil.png" alt="Retrato de Lucas Domingues" width="500" height="500" />
+          </div>
+          <figcaption class="portrait-stage__caption">Lucas Domingues <span>/</span> Perfil</figcaption>
+        </figure>
+      </div>
+
+      <a class="scroll-cue" href="#links" aria-label="Rolar para conhecer os links">
+        <span class="scroll-cue__line" aria-hidden="true"></span>
+        <span>Continue explorando</span>
+      </a>
+    </section>
+
+    <section class="link-section page-shell" id="links" aria-labelledby="links-title">
+      <div class="section-heading reveal-on-scroll">
+        <p class="section-heading__eyebrow">Escolha por onde começar</p>
+        <h2 id="links-title">Meu espaço na web<span>.</span></h2>
+      </div>
+
+      <div class="link-grid">
+        <a class="link-card reveal-on-scroll" href="https://github.com/LucasNDDomingues" target="_blank" rel="noopener noreferrer" style="--reveal-delay: 0ms">
+          <span class="link-card__top"><span>01</span><span class="link-card__arrow" aria-hidden="true">↗</span></span>
+          <span class="link-card__title">Sobre mim</span>
+          <span class="link-card__description">Conheça minha trajetória.</span>
+          <span class="link-card__rule" aria-hidden="true"></span>
+        </a>
+
+        <a class="link-card reveal-on-scroll" href="https://github.com/LucasNDDomingues?tab=repositories" target="_blank" rel="noopener noreferrer" style="--reveal-delay: 90ms">
+          <span class="link-card__top"><span>02</span><span class="link-card__arrow" aria-hidden="true">↗</span></span>
+          <span class="link-card__title">Repositórios</span>
+          <span class="link-card__description">Projetos e experimentos no GitHub.</span>
+          <span class="link-card__rule" aria-hidden="true"></span>
+        </a>
+
+        <a class="link-card reveal-on-scroll" href="./curriculo.html" style="--reveal-delay: 180ms">
+          <span class="link-card__top"><span>03</span><span class="link-card__arrow" aria-hidden="true">↗</span></span>
+          <span class="link-card__title">Currículo</span>
+          <span class="link-card__description">Experiências e formação.</span>
+          <span class="link-card__rule" aria-hidden="true"></span>
+        </a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer page-shell">
+    <p>Feito com carinho por <a href="https://github.com/LucasNDDomingues?tab=repositories" target="_blank" rel="noopener noreferrer">Lucas Domingues</a></p>
+    <nav class="social-links" aria-label="Redes sociais">
+      <a href="https://www.linkedin.com/in/lucasnddomingues/" target="_blank" rel="noopener noreferrer">LinkedIn <span aria-hidden="true">↗</span></a>
+      <a href="https://github.com/LucasNDDomingues" target="_blank" rel="noopener noreferrer">GitHub <span aria-hidden="true">↗</span></a>
+      <a href="https://www.instagram.com/lucas.domingues___/" target="_blank" rel="noopener noreferrer">Instagram <span aria-hidden="true">↗</span></a>
+    </nav>
+  </footer>
 </body>
 
 </html>
